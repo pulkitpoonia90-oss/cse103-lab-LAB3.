@@ -5,7 +5,8 @@
 - Git 2.x or higher
 
 ## How to Run
-
-git clone <repo-url>
+```bash
+git clone https://github.com/pulkitpoonia90-oss/cse103-lab-LAB3.git
 cd cse103-lab-LAB3
 python3 src/main.py
+```
